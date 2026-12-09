@@ -302,4 +302,4 @@ En todos los casos de error el programa termina con un mensaje de una línea y u
 
 ## Vídeo Explicativo
 
-[Ver vídeo explicativo de la Kata 3](ENLACE_VIDEO_DRIVE)
+[Ver vídeo explicativo de la Kata 3](https://drive.google.com/file/d/1Qdhk4i7ODf6mXdTELlw8q8G1PgtRqWX5/view?usp=sharing)
