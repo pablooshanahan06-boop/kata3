@@ -1,0 +1,29 @@
+{
+  "criterion": "well-formed posts with at least 5 words in the title",
+  "total": 8,
+  "valid": 3,
+  "discarded": 5,
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+      "titleWords": 9,
+      "bodyWords": 20
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+      "titleWords": 9,
+      "bodyWords": 23
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "title": "dolorem eum magni eos aperiam quia",
+      "titleWords": 6,
+      "bodyWords": 23
+    }
+  ]
+}
